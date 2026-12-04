@@ -1,49 +1,34 @@
-# 👋 Hi, I'm Ali!
+# Ali Moiez
 
-🎓 Certified Business Analyst  
-📍 Based in Pakistan | 💼 Aspiring Business Intelligence Professional  
-💬 Passionate about solving business problems using data-driven insights.
+**Data Engineer** in Lahore, Pakistan. I build batch and streaming data pipelines, and I test that what they produce is right.
 
----
+- Data Engineer Intern at **NETSOL Technologies**, Lahore (Sep 2026 to present): batch and streaming pipelines on Google Cloud (Pub/Sub, Dataflow, BigQuery) and Microsoft Fabric (Data Factory, PySpark, Delta Lake on OneLake).
+- BSc Computer Science (Artificial Intelligence), Islamia University of Bahawalpur, 2026.
+- Portfolio: **[alimoiez22.github.io](https://alimoiez22.github.io/)** · [LinkedIn](https://www.linkedin.com/in/ali-moiez-/)
 
-## 💼 What I’m Working On
+## Featured projects
 
-- Business Case Studies & Dashboards  
-- Analyzing Business Processes & KPIs  
-- Creating Reports & Visuals in Power BI and Excel  
-- Gathering & Interpreting Business Requirements  
+| Project | What it shows | Stack |
+|---|---|---|
+| [**sentinel-aq**](https://github.com/Alimoiez22/sentinel-aq) | Incremental air-quality pipeline on real OpenAQ PM2.5 data from Lahore. Recovers from failures and proves the recovered data matches a golden rebuild, tested against a 15-fault catalogue. | Python, PostgreSQL, PostGIS, Airflow |
+| [**ais-mobility-warehouse**](https://github.com/Alimoiez22/ais-mobility-warehouse) | Star-schema warehouse on 15.8M ship-tracking messages that reruns end to end with one command. Data-quality rules removed 42% of records; storing rows in location order made a small-area query 99× faster than a full scan. | PostgreSQL, PostGIS, MobilityDB, Docker |
+| [**ais-streaming-lakehouse**](https://github.com/Alimoiez22/ais-streaming-lakehouse) | Flink vs Spark Structured Streaming on a replayed, disordered stream of real ship positions, with every output row checked against an exact DuckDB ground truth. | Kafka, Flink SQL, PySpark, DuckDB, Parquet |
+| [**lahore-pm25-mlops**](https://github.com/Alimoiez22/lahore-pm25-mlops) | PM2.5 forecasts for Lahore built on Sentinel-AQ's verified data, always scored against simple baselines. MLflow registry, FastAPI service, drift monitoring. | LightGBM, MLflow, FastAPI, DuckDB |
+| [**ais-vessel-type-classification**](https://github.com/Alimoiez22/ais-vessel-type-classification) | Predicts ship type from movement. Shows that splitting segments at random instead of by vessel inflates the score by 0.16. | scikit-learn, DuckDB |
+| [**retail-forecasting-inventory-health**](https://github.com/Alimoiez22/retail-forecasting-inventory-health) | Final-year project: Store × SKU sales forecasting (11.28% MAPE vs 17.42% baseline) with a Power BI star schema. | XGBoost, MLflow, FastAPI, Power BI |
 
----
+Every featured project has automated tests and CI on GitHub Actions.
 
-## 🧰 Tools & Skills
+## Skills
 
-**Analysis & Reporting:**  
-- Microsoft Excel & Google Sheets  
-- Power BI  
-- SQL (MySQL, PostgreSQL)
+- **Data engineering:** ETL/ELT, batch and streaming pipelines, data warehousing, star-schema modelling, data quality, PySpark, Delta Lake, Kafka, Flink SQL, Airflow
+- **Cloud:** Google Cloud (BigQuery, Dataflow, Pub/Sub), Microsoft Fabric (OneLake, Data Factory)
+- **Code and databases:** Python, SQL, T-SQL, PostgreSQL, PostGIS, MobilityDB, DuckDB
+- **ML and analytics:** scikit-learn, XGBoost, LightGBM, MLflow, Power BI (DAX), Tableau
+- **Tools:** Docker, Git, GitHub Actions, FastAPI
 
-**Other Skills:**  
-- Business Process Analysis  
-- Requirement Gathering  
-- Dashboard & Report Design  
-- Data-Driven Decision Making  
-- Stakeholder Communication  
+## Earlier work
 
----
+Business-analytics projects from 2025 (Power BI, Excel, Tableau, BigQuery), such as [Cyclistic BI Capstone](https://github.com/Alimoiez22/Cyclistic-BI-Capstone-Project) and the Accenture and Tata virtual internships.
 
-## 📂 Featured Projects
-
-🚀 Explore my repositories for projects that show:  
-- 📋 Business use case analysis  
-- 📈 Interactive dashboards in Power BI  
-- 📊 Reporting automation using Excel  
-- 🗂️ SQL for business reporting and KPIs
-
----
-
-## 🌱 Currently Learning
-
-- DAX for Power BI  
-- Business Process Mapping  
-- Preparing for PL-300: Microsoft Power BI Data Analyst Certification  
-- Improving Presentation & Storytelling Skills  
+📫 alimoiezasalamrajputt@gmail.com
