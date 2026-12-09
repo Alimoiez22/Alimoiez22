@@ -20,9 +20,11 @@ Every featured project has automated tests and CI on GitHub Actions, and its des
 
 I build with AI coding assistants; I set the questions, review the design decisions, and write the analysis.
 
-### Also on GitHub (design decisions still under review)
+### More projects
 
-- [ais-streaming-lakehouse](https://github.com/Alimoiez22/ais-streaming-lakehouse): Flink vs Spark Structured Streaming on a replayed, disordered stream of real ship positions, checked against an exact DuckDB ground truth.
+Both have tests and CI. I accepted their design decisions as a batch rather than one by one, so they are listed apart from the featured work.
+
+- [ais-streaming-lakehouse](https://github.com/Alimoiez22/ais-streaming-lakehouse): Flink vs Spark Structured Streaming on a replayed, disordered stream of real ship positions, checked against an exact DuckDB ground truth. Under heavy disorder, 43% of Flink's and 64% of Spark's 5-minute windows were exactly right.
 - [ais-vessel-type-classification](https://github.com/Alimoiez22/ais-vessel-type-classification): predicts ship type from movement; splitting segments at random instead of by vessel inflates the score by 0.16.
 
 ## Skills
