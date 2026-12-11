@@ -37,6 +37,15 @@ Both have tests and CI. I accepted their design decisions as a batch rather than
 
 ## Earlier work
 
-Business-analytics projects from 2025 (Power BI, Excel, Tableau, BigQuery), such as [Cyclistic BI Capstone](https://github.com/Alimoiez22/Cyclistic-BI-Capstone-Project) and the Accenture and Tata virtual internships.
+Business-analytics projects from 2025 (Power BI, Excel, Tableau, BigQuery), such as [Cyclistic BI Capstone](https://github.com/Alimoiez22/Cyclistic-BI-Capstone-Project), [British Airways reviews](https://public.tableau.com/app/profile/ali.moiez/viz/CustomerInsightsfromBritishAirwaysReviews/Dashboard1) (Tableau, inspired by Mo Chen), and the Accenture and Tata job simulations on Forage.
+
+## Certifications
+
+- Google Business Intelligence Professional Certificate (Aug 2025)
+- Business Analysis Foundations, IIBA (Jun 2025)
+- Generative AI for Business Analysts, PMI (Jun 2025)
+- SQL and Power BI courses from Codecademy and LinkedIn (May 2025)
+
+Full list on [LinkedIn](https://www.linkedin.com/in/ali-moiez-/).
 
 📫 alimoiezasalamrajputt@gmail.com
