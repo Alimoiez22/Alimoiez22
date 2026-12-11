@@ -2,7 +2,7 @@
 
 **Data Engineer** in Lahore, Pakistan. I build batch and streaming data pipelines, and I test that what they produce is right.
 
-- Data Engineer Intern at **NETSOL Technologies**, Lahore (Sep 2026 to present): batch and streaming pipelines on Google Cloud (Pub/Sub, Dataflow, BigQuery) and Microsoft Fabric (Data Factory, PySpark, Delta Lake on OneLake).
+- Data Engineer Intern at **NETSOL Technologies**, Lahore (Oct 2026 to present; trainee since Sep 2026): batch and streaming pipelines on Google Cloud (Pub/Sub, Dataflow, BigQuery) and Microsoft Fabric (Data Factory, PySpark, Delta Lake on OneLake).
 - BS Computer Science, Islamia University of Bahawalpur, 2026.
 - Portfolio: **[alimoiez22.github.io](https://alimoiez22.github.io/)** · [LinkedIn](https://www.linkedin.com/in/ali-moiez-/)
 
